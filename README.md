@@ -28,6 +28,6 @@ source data, and parking-enforcement cameras are left out.
 The source changes about twice a year. The file is rebuilt with
 `scripts/update_speed_cameras.py` in the app's repository and committed here.
 The app fetches
-`https://raw.githubusercontent.com/codeonme/beamcast-data/main/cameras.json`.
+`https://raw.githubusercontent.com/kht80/beamcast-data/main/cameras.json`.
 
 출처: 경찰청, 지방자치단체 · 공공데이터포털
