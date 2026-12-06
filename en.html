@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeamCast — your phone screen in a browser</title>
+<meta name="description" content="Shows your phone's screen and sound in the web browser of a car or a PC. The receiving side only opens an address.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="en.html"><img src="icon.png" alt="" width="34" height="34">BeamCast</a>
+<a class="lang" href="index.html" hreflang="ko">한국어</a>
+</header>
+<main>
+<section class="lede"><h1>Your phone screen,<br>one address away.</h1><div><p>BeamCast sends your phone's screen and sound to a web browser on the same network. The browser of a car's touchscreen or a PC: the receiving side installs nothing.</p><p class="soon"><b>Google Play · App Store</b> coming soon</p></div></section>
+<figure class="stage" style="margin:0"><svg viewBox="0 0 1000 430" role="img" aria-label="A beam of light from a phone to a browser window with an address bar">
+<defs>
+<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#2457f5" stop-opacity=".85"/><stop offset="1" stop-color="#8fd8ff" stop-opacity=".12"/></linearGradient>
+<linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27407f"/><stop offset="1" stop-color="#162448"/></linearGradient>
+</defs>
+<path d="M118 330 L330 60 L330 396 Z" fill="url(#beam)"/>
+<g>
+<rect x="330" y="20" width="650" height="396" rx="18" fill="#0a1022" stroke="#33426b" stroke-width="2"/>
+<rect x="346" y="34" width="618" height="38" rx="10" fill="#141d38"/>
+<circle cx="366" cy="53" r="5" fill="#33426b"/><circle cx="384" cy="53" r="5" fill="#33426b"/>
+<text x="410" y="59" font-family="IBM Plex Mono, Menlo, monospace" font-size="17" fill="#cfe0ff">http://192.168.43.1:8080<tspan class="caret" fill="#8fd8ff">▏</tspan></text>
+<rect x="346" y="84" width="446" height="318" rx="10" fill="url(#scr)"/>
+<rect x="372" y="110" width="210" height="16" rx="8" fill="#8fd8ff" opacity=".9"/>
+<rect x="372" y="140" width="330" height="10" rx="5" fill="#6f86bd"/>
+<rect x="372" y="160" width="270" height="10" rx="5" fill="#6f86bd" opacity=".7"/>
+<rect x="372" y="196" width="394" height="120" rx="12" fill="#0e1730" opacity=".75"/>
+<circle cx="430" cy="256" r="26" fill="#2457f5"/>
+<rect x="476" y="238" width="180" height="12" rx="6" fill="#cfe0ff"/>
+<rect x="476" y="262" width="120" height="10" rx="5" fill="#6f86bd"/>
+<rect x="372" y="336" width="186" height="42" rx="21" fill="#2457f5"/>
+<rect x="580" y="336" width="186" height="42" rx="21" fill="#22305a"/>
+<rect x="806" y="84" width="158" height="318" rx="10" fill="#101831"/>
+<text x="885" y="146" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="54" font-weight="500" fill="#f4f7fb">62</text>
+<text x="885" y="172" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="14" fill="#8b97b3">km/h</text>
+<line x1="826" y1="198" x2="944" y2="198" stroke="#22305a" stroke-width="2"/>
+<text x="885" y="240" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="26" fill="#cfe0ff">09:41</text>
+<line x1="826" y1="266" x2="944" y2="266" stroke="#22305a" stroke-width="2"/>
+<text x="885" y="308" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="22" fill="#cfe0ff">NE 48°</text>
+<text x="885" y="366" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="18" fill="#8b97b3">12.4 km</text>
+</g>
+<g>
+<rect x="24" y="150" width="112" height="226" rx="18" fill="#0a1022" stroke="#4a5d92" stroke-width="2"/>
+<rect x="34" y="164" width="92" height="198" rx="8" fill="url(#scr)"/>
+<rect x="42" y="174" width="46" height="6" rx="3" fill="#8fd8ff"/>
+<rect x="42" y="186" width="70" height="4" rx="2" fill="#6f86bd"/>
+<rect x="42" y="204" width="76" height="52" rx="6" fill="#0e1730" opacity=".75"/>
+<circle cx="56" cy="230" r="8" fill="#2457f5"/>
+<rect x="70" y="224" width="38" height="5" rx="2.5" fill="#cfe0ff"/>
+<rect x="42" y="266" width="36" height="14" rx="7" fill="#2457f5"/>
+<rect x="82" y="266" width="36" height="14" rx="7" fill="#22305a"/>
+<circle cx="118" cy="330" r="13" fill="#f4f7fb"/><circle cx="118" cy="330" r="7" fill="#2457f5"/>
+</g>
+</svg><figcaption><span>The phone becomes a small server</span><span>The browser opens its address</span><span>No account, no cloud relay</span></figcaption></figure>
+<section class="block" id="how"><h2>How it works<small>Three steps, in order</small></h2><ol class="steps"><li><strong>Join the same network</strong><span>Connect the phone and the receiving device to the phone's hotspot or the same Wi-Fi.</span></li><li><strong>Start mirroring in the app</strong><span>The app shows the address to open.</span></li><li><strong>Type the address in the browser</strong><span>Picture and sound appear right away.</span><br><code class="addr">http://192.168.43.1:8080</code></li></ol></section>
+<section class="block" id="features"><h2>What it does</h2><div><dl class="feats"><div><dt>Screen and sound</dt><dd>What the phone shows and plays, as it is. Quality adapts by itself, or you choose it.</dd></div><div><dt>Layouts</dt><dd>Full screen, picture-in-picture, or on the left, right, top or bottom with a dashboard in the remaining space.</dd></div><div><dt>Dashboard and widgets</dt><dd>Clock, speed, heading and altitude, trip distance and time, shown in the browser.</dd></div><div><dt>Speed-camera alerts<i>South Korea</i></dt><dd>About 31,000 fixed cameras, announced by type. Each type can be switched off, and the volume is adjustable.</dd></div><div><dt>Call and message banners<i>Android · optional</i></dt><dd>Only if you grant notification access: incoming calls and messages appear as a banner in the browser.</dd></div><div><dt>Control the phone from the browser<i>Android · optional</i></dt><dd>Touch and type on the phone from the browser, show a display separate from the phone's, and turn the phone's screen off while mirroring.</dd></div></dl><p class="fine">The optional Android features work only after you switch on the “privileged daemon” yourself through wireless debugging.</p></div></section>
+<section class="block" id="safety"><h2>While driving</h2><div><p class="warn">Drivers must not watch or operate the screen while driving. In a car, BeamCast is for passengers, or for use while parked.</p><p>Many car browsers do not play video while the car is moving. BeamCast then sends the picture as still images, which move less smoothly. Follow the law where you drive.</p></div></section>
+<section class="block" id="requirements"><h2>What you need</h2><ul class="plain"><li><b>Phone</b>An Android phone or an iPhone</li><li><b>Receiving device</b>Anything with a web browser — a car's touchscreen, a PC</li><li><b>Network</b>Both on the same network (the phone's hotspot or Wi-Fi)</li><li><b>Languages</b>13 languages, including English, Korean and Japanese</li></ul></section>
+<section class="block" id="faq"><h2>Questions</h2><div><details><summary>Do I need an account?</summary><p>No. There is no account. Settings are stored only on the phone.</p></details><details><summary>Does my screen pass through a server on the internet?</summary><p>No. Picture and sound go straight from the phone to the browser you opened, over the local network. Nothing is sent to or stored on the developer’s servers.</p></details><details><summary>Can other people see my screen?</summary><p>Anyone on the same network who opens the address can. Use your own hotspot or a network you trust.</p></details><details><summary>The picture is less smooth while driving.</summary><p>When the car browser refuses video while moving, BeamCast switches to still images.</p></details><details><summary>Are there ads?</summary><p>The phone app may show one full-screen ad after you stop mirroring, at most once a day and not during your first three uses. There are no ads in the browser.</p></details></div></section>
+<section class="block" id="support"><h2>Contact<small>CodeOnMe</small></h2><div><p style="margin:0 0 10px;color:var(--soft)">If something does not work or you have a question, write to us.</p><a class="mail" href="mailto:no1steel@codeonme.co.kr">no1steel@codeonme.co.kr</a></div></section>
+<section class="block" id="privacy"><h2>Privacy</h2><div><p style="margin:0 0 10px;color:var(--soft)">BeamCast has no accounts, and the developer collects no personal information.</p><ul class="plain"><li><a href="privacy-en.html">Privacy Policy (English)</a></li><li><a href="privacy.html">개인정보처리방침 (한국어)</a></li></ul></div></section>
+</main>
+<footer><span>© 2026 CodeOnMe</span><span><a href="en.html">BeamCast</a> · <a href="privacy-en.html">Privacy</a> · <a href="mailto:no1steel@codeonme.co.kr">no1steel@codeonme.co.kr</a></span></footer>
+</div>
+</body>
+</html>
