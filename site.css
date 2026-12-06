@@ -105,6 +105,25 @@ footer a { color: var(--soft); }
 .contact-card p { margin: 0 0 10px; color: var(--soft); }
 .contact-link { font: 500 18px var(--mono); color: var(--ink); }
 
+/* ---- the guide: the same document frame, numbered only where the reader follows an order */
+.doc-head .lead { margin: 16px 0 0; max-width: 60ch; color: var(--soft); font-size: 18px; }
+.toc-links { margin: 18px 0 0; }
+.toc-links a { display: block; padding: 3px 0; }
+.guide { counter-reset: none; }
+.guide .toc li::before, .guide .doc-body h2::before { content: none; }
+.guide .doc-card { scroll-margin-top: 20px; }
+.doc-body h3 { margin: 28px 0 8px; font-size: 17.5px; letter-spacing: -0.02em; }
+.doc-body code { font: 500 .88em var(--mono); background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; white-space: nowrap; color: var(--ink); }
+.doc-body ul.plain { padding-left: 0; margin: 12px 0; }
+.doc-body .plain li { padding: 10px 0; }
+.doc-body .plain li:first-child { padding-top: 0; }
+.seq { list-style: none; margin: 12px 0; padding: 0; counter-reset: seq; }
+.seq li { counter-increment: seq; display: grid; grid-template-columns: 36px minmax(0, 1fr); padding: 12px 0; border-top: 1px solid var(--line); }
+.seq li:first-child { border-top: 0; padding-top: 4px; }
+.seq li::before { content: counter(seq); font: 500 17px/1.7 var(--mono); color: var(--blue); }
+.doc-body .fine { margin-top: 14px; color: var(--soft); }
+.doc-body .warn { color: var(--ink); }
+
 @media (max-width: 820px) {
   body { font-size: 16px; }
   .wrap { padding: 0 20px; }
