@@ -3,67 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BeamCast — 휴대폰 화면을 브라우저로</title>
-<meta name="description" content="휴대폰의 화면과 소리를 차량이나 PC의 웹 브라우저에 그대로 보여 주는 앱. 받는 쪽은 주소만 열면 됩니다.">
+<title>BeamCast — 휴대폰 화면을 테슬라 화면으로</title>
+<meta name="description" content="휴대폰의 화면과 소리를 테슬라 차량 브라우저나 PC의 웹 브라우저에 그대로 보여 주는 앱. 차에는 설치 없이 주소만 열면 됩니다.">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<div class="wrap">
+<div class="night"><div class="wrap">
 <header class="top">
 <a class="brand" href="index.html"><img src="icon.png" alt="" width="34" height="34">BeamCast</a>
 <a class="lang" href="en.html" hreflang="en">English</a>
 </header>
-<main>
-<section class="lede"><h1>휴대폰 화면을,<br>주소 하나로.</h1><div><p>BeamCast는 휴대폰의 화면과 소리를 같은 네트워크에 있는 웹 브라우저로 보냅니다. 차량 터치스크린의 브라우저든 PC든, 받는 쪽은 아무것도 설치하지 않습니다.</p><p class="soon"><b>Google Play · App Store</b> 출시 준비 중</p></div></section>
-<figure class="stage" style="margin:0"><svg viewBox="0 0 1000 430" role="img" aria-label="휴대폰에서 나온 빛줄기가 주소창이 있는 브라우저 화면으로 이어지는 그림">
+<section class="hero" data-where="car">
+<div class="hero-head"><h1>휴대폰 화면을,<br><span class="to to-car">테슬라 화면으로.</span><span class="to to-pc">PC 모니터로.</span></h1><div class="hero-side"><p>내비게이션, 음악, 메시지. 휴대폰에 있는 것이 차의 큰 화면에 그대로 나옵니다. 차에는 아무것도 설치하지 않습니다. 차량 브라우저에서 주소 하나만 엽니다. PC 브라우저에서도 같은 방법으로 됩니다.</p>
+<div class="where" role="group" aria-label="어디에서 볼지"><button type="button" value="car" aria-pressed="true">차에서</button><button type="button" value="pc" aria-pressed="false">PC에서</button></div>
+<p class="soon"><b>Google Play · App Store</b> 출시 준비 중</p></div></div>
+<figure class="scene"><svg viewBox="0 0 1200 600" role="img" aria-label="밤의 운전석에서 본 그림. 콘솔 위 휴대폰에서 나온 빛이 내비게이션이 떠 있는 넓은 중앙 화면으로 이어진다">
 <defs>
-<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#2457f5" stop-opacity=".85"/><stop offset="1" stop-color="#8fd8ff" stop-opacity=".12"/></linearGradient>
-<linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27407f"/><stop offset="1" stop-color="#162448"/></linearGradient>
+<linearGradient id="lit" x1="0" x2="1"><stop offset="0" stop-color="#2660ff"/><stop offset="1" stop-color="#7de3ff"/></linearGradient>
+<linearGradient id="map" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16306e"/><stop offset="1" stop-color="#0d1c44"/></linearGradient>
+<linearGradient id="fan" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8fdcff" stop-opacity=".85"/><stop offset="1" stop-color="#8fdcff" stop-opacity=".16"/></linearGradient>
+<linearGradient id="fan-side" x1="1" x2="0"><stop offset="0" stop-color="#8fdcff" stop-opacity=".85"/><stop offset="1" stop-color="#8fdcff" stop-opacity=".16"/></linearGradient>
+<linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#3a5caa" stop-opacity="0"/><stop offset=".55" stop-color="#5f8fe8"/><stop offset="1" stop-color="#3a5caa" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>
+<clipPath id="pic"><rect x="312" y="84" width="424" height="309" rx="10"/></clipPath>
 </defs>
-<path d="M118 330 L330 60 L330 396 Z" fill="url(#beam)"/>
-<g>
-<rect x="330" y="20" width="650" height="396" rx="18" fill="#0a1022" stroke="#33426b" stroke-width="2"/>
-<rect x="346" y="34" width="618" height="38" rx="10" fill="#141d38"/>
-<circle cx="366" cy="53" r="5" fill="#33426b"/><circle cx="384" cy="53" r="5" fill="#33426b"/>
-<text x="410" y="59" font-family="IBM Plex Mono, Menlo, monospace" font-size="17" fill="#cfe0ff">http://192.168.43.1:8080<tspan class="caret" fill="#8fd8ff">▏</tspan></text>
-<rect x="346" y="84" width="446" height="318" rx="10" fill="url(#scr)"/>
-<rect x="372" y="110" width="210" height="16" rx="8" fill="#8fd8ff" opacity=".9"/>
-<rect x="372" y="140" width="330" height="10" rx="5" fill="#6f86bd"/>
-<rect x="372" y="160" width="270" height="10" rx="5" fill="#6f86bd" opacity=".7"/>
-<rect x="372" y="196" width="394" height="120" rx="12" fill="#0e1730" opacity=".75"/>
-<circle cx="430" cy="256" r="26" fill="#2457f5"/>
-<rect x="476" y="238" width="180" height="12" rx="6" fill="#cfe0ff"/>
-<rect x="476" y="262" width="120" height="10" rx="5" fill="#6f86bd"/>
-<rect x="372" y="336" width="186" height="42" rx="21" fill="#2457f5"/>
-<rect x="580" y="336" width="186" height="42" rx="21" fill="#22305a"/>
-<rect x="806" y="84" width="158" height="318" rx="10" fill="#101831"/>
-<text x="885" y="146" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="54" font-weight="500" fill="#f4f7fb">62</text>
-<text x="885" y="172" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="14" fill="#8b97b3">km/h</text>
-<line x1="826" y1="198" x2="944" y2="198" stroke="#22305a" stroke-width="2"/>
-<text x="885" y="240" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="26" fill="#cfe0ff">09:41</text>
-<line x1="826" y1="266" x2="944" y2="266" stroke="#22305a" stroke-width="2"/>
-<text x="885" y="308" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="22" fill="#cfe0ff">NE 48°</text>
-<text x="885" y="366" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="18" fill="#8b97b3">12.4 km</text>
+<rect x="312" y="42" width="576" height="351" rx="16" fill="#2e6bff" opacity=".55" filter="url(#glow)"/>
+
+<g class="in-car">
+<path d="M0 432H1200V600H0Z" fill="#070a12"/>
+<rect x="0" y="431" width="1200" height="3" fill="url(#edge)"/>
+<path d="M648 462 L692 462 L860 405 L470 405 Z" fill="url(#fan)"/>
 </g>
-<g>
-<rect x="24" y="150" width="112" height="226" rx="18" fill="#0a1022" stroke="#4a5d92" stroke-width="2"/>
-<rect x="34" y="164" width="92" height="198" rx="8" fill="url(#scr)"/>
-<rect x="42" y="174" width="46" height="6" rx="3" fill="#8fd8ff"/>
-<rect x="42" y="186" width="70" height="4" rx="2" fill="#6f86bd"/>
-<rect x="42" y="204" width="76" height="52" rx="6" fill="#0e1730" opacity=".75"/>
-<circle cx="56" cy="230" r="8" fill="#2457f5"/>
-<rect x="70" y="224" width="38" height="5" rx="2.5" fill="#cfe0ff"/>
-<rect x="42" y="266" width="36" height="14" rx="7" fill="#2457f5"/>
-<rect x="82" y="266" width="36" height="14" rx="7" fill="#22305a"/>
-<circle cx="118" cy="330" r="13" fill="#f4f7fb"/><circle cx="118" cy="330" r="7" fill="#2457f5"/>
+<g class="in-pc">
+<path d="M0 522H1200V600H0Z" fill="#070a12"/>
+<rect x="0" y="521" width="1200" height="3" fill="url(#edge)"/>
+<rect x="574" y="400" width="52" height="104" fill="#0b1226" stroke="#2a3a66" stroke-width="2"/>
+<rect x="486" y="500" width="228" height="22" rx="8" fill="#0b1226" stroke="#2a3a66" stroke-width="2"/>
+<rect x="96" y="538" width="330" height="40" rx="9" fill="#0e1730" stroke="#2a3a66" stroke-width="2"/>
+<path d="M116 552H406M116 564H406" stroke="#2a3a66" stroke-width="3" stroke-dasharray="16 6"/>
+<path d="M990 432 L990 500 L900 360 L900 110 Z" fill="url(#fan-side)"/>
+</g>
+
+<rect x="300" y="30" width="600" height="375" rx="24" fill="#04060a" stroke="#d6e4fa" stroke-width="2.5"/>
+<rect x="312" y="42" width="576" height="36" rx="10" fill="#0c1430"/>
+<circle cx="330" cy="60" r="4.5" fill="#33426b"/><circle cx="346" cy="60" r="4.5" fill="#33426b"/>
+<text class="in-car" x="368" y="66" font-family="IBM Plex Mono, Menlo, monospace" font-size="16" fill="#cfe0ff">http://3.3.3.3:8080<tspan class="caret" fill="#8fd8ff">▏</tspan></text>
+<text class="in-pc" x="368" y="66" font-family="IBM Plex Mono, Menlo, monospace" font-size="16" fill="#cfe0ff">http://192.168.0.12:8080<tspan class="caret" fill="#8fd8ff">▏</tspan></text>
+<g clip-path="url(#pic)">
+<rect x="312" y="84" width="424" height="309" fill="url(#map)"/>
+<path d="M300 300L760 236M420 70L470 410M600 70L560 410M300 170L760 140" stroke="#24407f" stroke-width="10" fill="none"/>
+<path d="M300 232L760 330M680 70L700 410" stroke="#1d3569" stroke-width="6" fill="none"/>
+<path d="M512 410C512 340 516 300 548 270C590 232 660 250 700 190C716 164 720 120 720 70" stroke="#0a1838" stroke-width="22" fill="none" stroke-linecap="round"/>
+<path class="route" d="M512 410C512 340 516 300 548 270C590 232 660 250 700 190C716 164 720 120 720 70" stroke="url(#lit)" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M514 300l22 52-22-12-22 12z" fill="#fff"/>
+<rect x="328" y="100" width="178" height="62" rx="14" fill="#2660ff"/>
+<path d="M352 146v-18q0-10 10-10h10m-7-8 8 8-8 8" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="394" y="140" font-family="IBM Plex Mono, Menlo, monospace" font-size="24" font-weight="500" fill="#fff">300 m</text>
+</g>
+<rect x="746" y="84" width="142" height="309" rx="10" fill="#0c1430"/>
+<text x="817" y="150" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="52" font-weight="500" fill="#f4f7fb">62</text>
+<text x="817" y="176" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="14" fill="#8b97b3">km/h</text>
+<line x1="766" y1="204" x2="868" y2="204" stroke="#22305a" stroke-width="2"/>
+<text x="817" y="248" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="25" fill="#cfe0ff">09:41</text>
+<line x1="766" y1="276" x2="868" y2="276" stroke="#22305a" stroke-width="2"/>
+<text x="817" y="318" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="21" fill="#cfe0ff">NE 48°</text>
+<text x="817" y="366" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="17" fill="#8b97b3">12.4 km</text>
+
+<g class="in-car">
+<circle cx="150" cy="650" r="262" fill="none" stroke="#5f8fe8" stroke-width="62"/>
+<circle cx="150" cy="650" r="259" fill="none" stroke="#070a12" stroke-width="56"/>
+<rect x="636" y="456" width="68" height="124" rx="14" fill="#f5f8fc"/>
+<rect x="643" y="466" width="54" height="104" rx="7" fill="url(#map)"/>
+<path d="M670 566c0-30 16-36 16-60v-34" stroke="url(#lit)" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<g class="in-pc">
+<rect x="986" y="398" width="68" height="124" rx="14" fill="#f5f8fc"/>
+<rect x="993" y="408" width="54" height="104" rx="7" fill="url(#map)"/>
+<path d="M1020 508c0-30 16-36 16-60v-34" stroke="url(#lit)" stroke-width="5" fill="none" stroke-linecap="round"/>
 </g>
 </svg><figcaption><span>휴대폰이 작은 서버가 됩니다</span><span>브라우저는 그 주소를 엽니다</span><span>계정도 클라우드 중계도 없습니다</span></figcaption></figure>
+</section>
+</div></div>
+<div class="wrap">
+<main>
+<section class="block" id="tesla"><h2>테슬라에서<small>차량 브라우저에서 쓰는 법</small></h2><div><dl class="feats"><div><dt>연결</dt><dd>휴대폰을 차량의 핫스팟에 연결하거나, 차량을 휴대폰의 핫스팟에 연결합니다. 차량 브라우저에서 앱이 보여 주는 주소를 엽니다. 대개 첫 번째 주소로 열립니다.</dd></div><div><dt>주소가 열리지 않을 때<i>가상 IP</i></dt><dd>차량 브라우저는 10.x, 192.168.x 같은 사설 주소를 열지 않습니다. 통신사가 휴대폰에 사설 주소만 주는 경우에는 앱의 설정에서 ‘가상 IP’를 켜고 <code class="addr">http://3.3.3.3:8080</code> 을 엽니다.</dd></div><div><dt>주행 중 화면</dt><dd>차량 브라우저는 주행 중 동영상 재생을 막습니다. 이때 BeamCast는 화면을 이미지로 바꿔 보냅니다. 움직임은 덜 부드럽지만 화면은 계속 나오고 소리도 이어집니다.</dd></div><div><dt>주행 중 Wi-Fi</dt><dd>차량을 휴대폰 핫스팟에 연결해 쓴다면, 차량의 Wi-Fi 설정에서 그 네트워크의 ‘드라이브 중 연결 유지’를 켜 두세요. 꺼져 있으면 출발할 때 연결이 끊깁니다.</dd></div><div><dt>내비 앱을 옆에<i>Android · 선택</i></dt><dd>휴대폰 화면과 내비 앱을 나란히 띄우고, 남는 자리에 속도와 단속 카메라 계기판을 둘 수 있습니다.</dd></div></dl><p class="fine">Tesla는 Tesla, Inc.의 상표입니다. BeamCast는 Tesla, Inc.와 관계가 없는 독립적인 앱이며, 다른 차량의 브라우저와 PC에서도 같은 방법으로 동작합니다.</p></div></section>
 <section class="block" id="how"><h2>사용 방법<small>순서대로 세 단계</small></h2><ol class="steps"><li><strong>같은 네트워크에 연결</strong><span>휴대폰 핫스팟이나 같은 Wi-Fi에 휴대폰과 받는 기기를 연결합니다.</span></li><li><strong>앱에서 미러링 시작</strong><span>시작을 누르면 앱이 열어야 할 주소를 보여 줍니다.</span></li><li><strong>브라우저에 주소 입력</strong><span>화면과 소리가 바로 나옵니다.</span><br><code class="addr">http://192.168.43.1:8080</code></li></ol></section>
-<section class="block" id="guide"><h2>사용 설명서<small>연결부터 조작까지</small></h2><div><p style="margin:0 0 10px;color:var(--soft)">연결하는 방법, 화면 구성, 브라우저에서 휴대폰을 조작하는 설정, 문제 해결을 순서대로 적었습니다.</p><ul class="plain"><li><a href="guide.html">사용 설명서 읽기</a></li></ul></div></section>
-<section class="block" id="features"><h2>할 수 있는 일</h2><div><dl class="feats"><div><dt>화면과 소리</dt><dd>휴대폰에 보이는 것과 들리는 것을 그대로 보냅니다. 화질은 자동으로 맞추거나 직접 고릅니다.</dd></div><div><dt>화면 배치</dt><dd>전체 화면, 작은 창, 또는 왼쪽·오른쪽·위·아래에 두고 나머지 자리에 계기판을 띄웁니다.</dd></div><div><dt>계기판과 위젯</dt><dd>브라우저에 시계, 속도, 방위와 고도, 주행 거리와 시간을 표시합니다.</dd></div><div><dt>과속 카메라 알림<i>대한민국</i></dt><dd>고정식 단속 카메라 약 31,000곳을 유형별로 알려 줍니다. 유형마다 켜고 끌 수 있고 음량을 조절합니다.</dd></div><div><dt>전화·메시지 배너<i>Android · 선택</i></dt><dd>알림 접근을 허용한 경우에만, 걸려 온 전화와 메시지를 브라우저에 배너로 보여 줍니다.</dd></div><div><dt>브라우저에서 휴대폰 조작<i>Android · 선택</i></dt><dd>터치와 글자 입력으로 휴대폰을 조작하고, 휴대폰과 별개인 화면을 띄우고, 미러링 중에 휴대폰 화면을 끕니다.</dd></div></dl><p class="fine">브라우저에서의 조작은 Android 접근성 설정에서 스위치 하나만 켜면 됩니다. 휴대폰 화면 완전히 끄기, 별도 화면 띄우기 같은 추가 기능은 ‘권한 데몬’을 설정해야 합니다. 방법은 사용 설명서에 있습니다.</p></div></section>
 <section class="block" id="safety"><h2>운전 중에는</h2><div><p class="warn">운전자는 주행 중에 화면을 보거나 조작해서는 안 됩니다. 차에서는 동승자가 쓰거나 주차 중에 사용하세요.</p><p>차량용 브라우저는 주행 중 동영상 재생을 막는 경우가 많습니다. 이때 BeamCast는 화면을 이미지로 바꿔 보내므로 움직임이 덜 부드럽습니다. 사용하는 지역의 법규를 따라 주세요.</p></div></section>
+<section class="block" id="features"><h2>할 수 있는 일</h2><div><dl class="feats"><div><dt>화면과 소리</dt><dd>휴대폰에 보이는 것과 들리는 것을 그대로 보냅니다. 화질은 자동으로 맞추거나 직접 고릅니다.</dd></div><div><dt>화면 배치</dt><dd>전체 화면, 작은 창, 또는 왼쪽·오른쪽·위·아래에 두고 나머지 자리에 계기판을 띄웁니다.</dd></div><div><dt>계기판과 위젯</dt><dd>브라우저에 시계, 속도, 방위와 고도, 주행 거리와 시간을 표시합니다.</dd></div><div><dt>과속 카메라 알림<i>대한민국</i></dt><dd>고정식 단속 카메라 약 31,000곳을 유형별로 알려 줍니다. 유형마다 켜고 끌 수 있고 음량을 조절합니다.</dd></div><div><dt>전화·메시지 배너<i>Android · 선택</i></dt><dd>알림 접근을 허용한 경우에만, 걸려 온 전화와 메시지를 브라우저에 배너로 보여 줍니다.</dd></div><div><dt>브라우저에서 휴대폰 조작<i>Android · 선택</i></dt><dd>터치와 글자 입력으로 휴대폰을 조작하고, 휴대폰과 별개인 화면을 띄우고, 미러링 중에 휴대폰 화면을 끕니다.</dd></div></dl><p class="fine">브라우저에서의 조작은 Android 접근성 설정에서 스위치 하나만 켜면 됩니다. 휴대폰 화면 완전히 끄기, 별도 화면 띄우기 같은 추가 기능은 ‘권한 데몬’을 설정해야 합니다. 방법은 사용 설명서에 있습니다.</p></div></section>
+<section class="block" id="guide"><h2>사용 설명서<small>연결부터 조작까지</small></h2><div><p style="margin:0 0 10px;color:var(--soft)">연결하는 방법, 화면 구성, 브라우저에서 휴대폰을 조작하는 설정, 문제 해결을 순서대로 적었습니다.</p><ul class="plain"><li><a href="guide.html">사용 설명서 읽기</a></li></ul></div></section>
 <section class="block" id="requirements"><h2>필요한 것</h2><ul class="plain"><li><b>휴대폰</b>Android 스마트폰 또는 iPhone</li><li><b>받는 기기</b>웹 브라우저가 있는 기기 — 차량 터치스크린, PC 등</li><li><b>네트워크</b>두 기기가 같은 네트워크에 있어야 합니다 (휴대폰 핫스팟 또는 Wi-Fi)</li><li><b>언어</b>한국어, 영어, 일본어를 포함한 13개 언어</li></ul></section>
 <section class="block" id="know"><h2>알아 두세요</h2><dl class="feats"><div><dt>같은 네트워크의 다른 사람</dt><dd>같은 네트워크에 있으면서 주소를 연 사람은 화면을 볼 수 있고, 조작을 켜 두었다면 조작도 할 수 있습니다. 본인의 핫스팟이나 믿을 수 있는 네트워크에서만 쓰세요.</dd></div><div><dt>배터리와 발열</dt><dd>화면을 계속 인코딩해 보내므로 배터리를 빨리 쓰고 휴대폰이 따뜻해집니다. 오래 쓸 때는 충전하면서 사용하고, 직사광선이 닿는 곳은 피하세요. 뜨거워지면 앱이 화질을 스스로 낮춥니다.</dd></div><div><dt>주행 중 화질</dt><dd>차량용 브라우저는 주행 중 동영상을 막는 경우가 많습니다. 이때는 이미지로 바꿔 보내므로 움직임이 덜 부드럽습니다.</dd></div><div><dt>소리</dt><dd>브라우저는 한 번 눌러야 소리를 재생합니다. 페이지의 소리 버튼을 한 번 눌러 주세요. 통화 음성은 보내지 않습니다.</dd></div><div><dt>과속 카메라 알림</dt><dd>대한민국 공공데이터의 고정식 카메라만 알려 주며, 이동식 단속과 최근에 바뀐 카메라는 빠질 수 있습니다. 참고용이며 실제 표지와 제한 속도를 따르세요.</dd></div><div><dt>휴대폰 화면</dt><dd>미러링 중에는 휴대폰 화면이 켜져 있어야 합니다. Android에서는 화면 끄기 버튼으로 화면을 어둡게 하거나(데몬 사용 시 완전히 끔) 둘 수 있습니다.</dd></div></dl></section>
 <section class="block" id="faq"><h2>자주 묻는 질문</h2><div><details><summary>회원가입을 해야 하나요?</summary><p>아니요. 계정이 없습니다. 설정은 휴대폰에만 저장됩니다.</p></details><details><summary>셀룰러 데이터를 사용하나요?</summary><p>미러링 자체는 사용하지 않습니다. 화면과 소리는 휴대폰과 브라우저 사이의 로컬 네트워크(핫스팟 또는 Wi-Fi) 안에서만 오가며 인터넷으로 나가지 않습니다. 다만 휴대폰에서 실행 중인 앱(내비, 음악·동영상 스트리밍 등)은 평소처럼 데이터를 쓰고, 앱의 광고와 과속 카메라 목록 업데이트도 인터넷을 사용합니다. 차량을 휴대폰 핫스팟에 연결한 경우에는 차량이 인터넷을 쓸 때 휴대폰의 데이터가 사용될 수 있습니다.</p></details><details><summary>받는 쪽에 앱을 설치해야 하나요?</summary><p>아니요. 웹 브라우저만 있으면 됩니다. 앱이 보여 주는 주소를 열면 끝입니다.</p></details><details><summary>넷플릭스 같은 앱은 왜 검게 나오나요?</summary><p>일부 동영상·금융 앱은 화면 녹화와 미러링을 스스로 막습니다. 그런 앱의 화면은 검게 보이며, BeamCast가 바꿀 수 없습니다.</p></details><details><summary>iPhone과 Android에서 되는 기능이 다른가요?</summary><p>화면과 소리 미러링, 배치, 계기판과 위젯은 둘 다 됩니다. 브라우저에서 휴대폰을 조작하는 기능, 전화·메시지 배너, 휴대폰 화면 끄기, 내비 앱 따로 띄우기는 Android에서만 됩니다. iOS는 앱이 다른 앱을 조작하거나 별도 화면에 띄우는 것을 허용하지 않습니다.</p></details><details><summary>화면이 인터넷 서버를 거쳐 가나요?</summary><p>아니요. 화면과 소리는 휴대폰에서 이용자가 연 브라우저로 로컬 네트워크를 통해 직접 갑니다. 개발자의 서버로 보내거나 저장하지 않습니다.</p></details><details><summary>다른 사람이 내 화면을 볼 수 있나요?</summary><p>같은 네트워크에 있으면서 주소를 연 사람은 볼 수 있습니다. 본인의 핫스팟이나 믿을 수 있는 네트워크에서만 사용하세요.</p></details><details><summary>주행 중에 화면이 끊겨 보여요.</summary><p>차량용 브라우저가 주행 중 동영상을 막으면 BeamCast가 이미지로 바꿔 보내기 때문입니다.</p></details><details><summary>광고가 있나요?</summary><p>휴대폰 앱에서 미러링을 끝낸 뒤 전면 광고가 하루에 최대 한 번 나올 수 있습니다. 처음 세 번 사용하는 동안에는 나오지 않고, 브라우저 화면에는 광고가 없습니다.</p></details></div></section>
@@ -71,6 +100,6 @@
 <section class="block" id="privacy"><h2>개인정보처리방침</h2><div><p style="margin:0 0 10px;color:var(--soft)">BeamCast는 계정을 만들지 않고, 개발자는 개인정보를 수집하지 않습니다.</p><ul class="plain"><li><a href="privacy.html">개인정보처리방침 (한국어)</a></li><li><a href="privacy-en.html">Privacy Policy (English)</a></li></ul></div></section>
 </main>
 <footer><span>© 2026 CodeOnMe</span><span><a href="index.html">BeamCast</a> · <a href="guide.html">사용 설명서</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="mailto:no1steel@codeonme.co.kr">no1steel@codeonme.co.kr</a></span></footer>
-</div>
+</div><script>document.querySelectorAll('.where button').forEach(function(b){b.addEventListener('click',function(){document.querySelector('.hero').dataset.where=b.value;document.querySelectorAll('.where button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})})})</script>
 </body>
 </html>

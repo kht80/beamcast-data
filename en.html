@@ -3,67 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BeamCast — your phone screen in a browser</title>
-<meta name="description" content="Shows your phone's screen and sound in the web browser of a car or a PC. The receiving side only opens an address.">
+<title>BeamCast — your phone screen on your Tesla's screen</title>
+<meta name="description" content="Shows your phone's screen and sound in the browser of a Tesla or a PC. Nothing to install in the car: it only opens an address.">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<div class="wrap">
+<div class="night"><div class="wrap">
 <header class="top">
 <a class="brand" href="en.html"><img src="icon.png" alt="" width="34" height="34">BeamCast</a>
 <a class="lang" href="index.html" hreflang="ko">한국어</a>
 </header>
-<main>
-<section class="lede"><h1>Your phone screen,<br>one address away.</h1><div><p>BeamCast sends your phone's screen and sound to a web browser on the same network. The browser of a car's touchscreen or a PC: the receiving side installs nothing.</p><p class="soon"><b>Google Play · App Store</b> coming soon</p></div></section>
-<figure class="stage" style="margin:0"><svg viewBox="0 0 1000 430" role="img" aria-label="A beam of light from a phone to a browser window with an address bar">
+<section class="hero" data-where="car">
+<div class="hero-head"><h1>Your phone screen,<br><span class="to to-car">on your Tesla’s screen.</span><span class="to to-pc">on a PC monitor.</span></h1><div class="hero-side"><p>Navigation, music, messages: what is on your phone appears on the car's big screen as it is. Nothing is installed in the car. Its browser opens one address. A PC's browser works the same way.</p>
+<div class="where" role="group" aria-label="Where to watch"><button type="button" value="car" aria-pressed="true">In the car</button><button type="button" value="pc" aria-pressed="false">On a PC</button></div>
+<p class="soon"><b>Google Play · App Store</b> coming soon</p></div></div>
+<figure class="scene"><svg viewBox="0 0 1200 600" role="img" aria-label="A car's cabin at night from the driver's seat. Light from a phone on the console reaches the wide centre screen, which shows navigation">
 <defs>
-<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#2457f5" stop-opacity=".85"/><stop offset="1" stop-color="#8fd8ff" stop-opacity=".12"/></linearGradient>
-<linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27407f"/><stop offset="1" stop-color="#162448"/></linearGradient>
+<linearGradient id="lit" x1="0" x2="1"><stop offset="0" stop-color="#2660ff"/><stop offset="1" stop-color="#7de3ff"/></linearGradient>
+<linearGradient id="map" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16306e"/><stop offset="1" stop-color="#0d1c44"/></linearGradient>
+<linearGradient id="fan" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8fdcff" stop-opacity=".85"/><stop offset="1" stop-color="#8fdcff" stop-opacity=".16"/></linearGradient>
+<linearGradient id="fan-side" x1="1" x2="0"><stop offset="0" stop-color="#8fdcff" stop-opacity=".85"/><stop offset="1" stop-color="#8fdcff" stop-opacity=".16"/></linearGradient>
+<linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#3a5caa" stop-opacity="0"/><stop offset=".55" stop-color="#5f8fe8"/><stop offset="1" stop-color="#3a5caa" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>
+<clipPath id="pic"><rect x="312" y="84" width="424" height="309" rx="10"/></clipPath>
 </defs>
-<path d="M118 330 L330 60 L330 396 Z" fill="url(#beam)"/>
-<g>
-<rect x="330" y="20" width="650" height="396" rx="18" fill="#0a1022" stroke="#33426b" stroke-width="2"/>
-<rect x="346" y="34" width="618" height="38" rx="10" fill="#141d38"/>
-<circle cx="366" cy="53" r="5" fill="#33426b"/><circle cx="384" cy="53" r="5" fill="#33426b"/>
-<text x="410" y="59" font-family="IBM Plex Mono, Menlo, monospace" font-size="17" fill="#cfe0ff">http://192.168.43.1:8080<tspan class="caret" fill="#8fd8ff">▏</tspan></text>
-<rect x="346" y="84" width="446" height="318" rx="10" fill="url(#scr)"/>
-<rect x="372" y="110" width="210" height="16" rx="8" fill="#8fd8ff" opacity=".9"/>
-<rect x="372" y="140" width="330" height="10" rx="5" fill="#6f86bd"/>
-<rect x="372" y="160" width="270" height="10" rx="5" fill="#6f86bd" opacity=".7"/>
-<rect x="372" y="196" width="394" height="120" rx="12" fill="#0e1730" opacity=".75"/>
-<circle cx="430" cy="256" r="26" fill="#2457f5"/>
-<rect x="476" y="238" width="180" height="12" rx="6" fill="#cfe0ff"/>
-<rect x="476" y="262" width="120" height="10" rx="5" fill="#6f86bd"/>
-<rect x="372" y="336" width="186" height="42" rx="21" fill="#2457f5"/>
-<rect x="580" y="336" width="186" height="42" rx="21" fill="#22305a"/>
-<rect x="806" y="84" width="158" height="318" rx="10" fill="#101831"/>
-<text x="885" y="146" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="54" font-weight="500" fill="#f4f7fb">62</text>
-<text x="885" y="172" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="14" fill="#8b97b3">km/h</text>
-<line x1="826" y1="198" x2="944" y2="198" stroke="#22305a" stroke-width="2"/>
-<text x="885" y="240" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="26" fill="#cfe0ff">09:41</text>
-<line x1="826" y1="266" x2="944" y2="266" stroke="#22305a" stroke-width="2"/>
-<text x="885" y="308" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="22" fill="#cfe0ff">NE 48°</text>
-<text x="885" y="366" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="18" fill="#8b97b3">12.4 km</text>
+<rect x="312" y="42" width="576" height="351" rx="16" fill="#2e6bff" opacity=".55" filter="url(#glow)"/>
+
+<g class="in-car">
+<path d="M0 432H1200V600H0Z" fill="#070a12"/>
+<rect x="0" y="431" width="1200" height="3" fill="url(#edge)"/>
+<path d="M648 462 L692 462 L860 405 L470 405 Z" fill="url(#fan)"/>
 </g>
-<g>
-<rect x="24" y="150" width="112" height="226" rx="18" fill="#0a1022" stroke="#4a5d92" stroke-width="2"/>
-<rect x="34" y="164" width="92" height="198" rx="8" fill="url(#scr)"/>
-<rect x="42" y="174" width="46" height="6" rx="3" fill="#8fd8ff"/>
-<rect x="42" y="186" width="70" height="4" rx="2" fill="#6f86bd"/>
-<rect x="42" y="204" width="76" height="52" rx="6" fill="#0e1730" opacity=".75"/>
-<circle cx="56" cy="230" r="8" fill="#2457f5"/>
-<rect x="70" y="224" width="38" height="5" rx="2.5" fill="#cfe0ff"/>
-<rect x="42" y="266" width="36" height="14" rx="7" fill="#2457f5"/>
-<rect x="82" y="266" width="36" height="14" rx="7" fill="#22305a"/>
-<circle cx="118" cy="330" r="13" fill="#f4f7fb"/><circle cx="118" cy="330" r="7" fill="#2457f5"/>
+<g class="in-pc">
+<path d="M0 522H1200V600H0Z" fill="#070a12"/>
+<rect x="0" y="521" width="1200" height="3" fill="url(#edge)"/>
+<rect x="574" y="400" width="52" height="104" fill="#0b1226" stroke="#2a3a66" stroke-width="2"/>
+<rect x="486" y="500" width="228" height="22" rx="8" fill="#0b1226" stroke="#2a3a66" stroke-width="2"/>
+<rect x="96" y="538" width="330" height="40" rx="9" fill="#0e1730" stroke="#2a3a66" stroke-width="2"/>
+<path d="M116 552H406M116 564H406" stroke="#2a3a66" stroke-width="3" stroke-dasharray="16 6"/>
+<path d="M990 432 L990 500 L900 360 L900 110 Z" fill="url(#fan-side)"/>
+</g>
+
+<rect x="300" y="30" width="600" height="375" rx="24" fill="#04060a" stroke="#d6e4fa" stroke-width="2.5"/>
+<rect x="312" y="42" width="576" height="36" rx="10" fill="#0c1430"/>
+<circle cx="330" cy="60" r="4.5" fill="#33426b"/><circle cx="346" cy="60" r="4.5" fill="#33426b"/>
+<text class="in-car" x="368" y="66" font-family="IBM Plex Mono, Menlo, monospace" font-size="16" fill="#cfe0ff">http://3.3.3.3:8080<tspan class="caret" fill="#8fd8ff">▏</tspan></text>
+<text class="in-pc" x="368" y="66" font-family="IBM Plex Mono, Menlo, monospace" font-size="16" fill="#cfe0ff">http://192.168.0.12:8080<tspan class="caret" fill="#8fd8ff">▏</tspan></text>
+<g clip-path="url(#pic)">
+<rect x="312" y="84" width="424" height="309" fill="url(#map)"/>
+<path d="M300 300L760 236M420 70L470 410M600 70L560 410M300 170L760 140" stroke="#24407f" stroke-width="10" fill="none"/>
+<path d="M300 232L760 330M680 70L700 410" stroke="#1d3569" stroke-width="6" fill="none"/>
+<path d="M512 410C512 340 516 300 548 270C590 232 660 250 700 190C716 164 720 120 720 70" stroke="#0a1838" stroke-width="22" fill="none" stroke-linecap="round"/>
+<path class="route" d="M512 410C512 340 516 300 548 270C590 232 660 250 700 190C716 164 720 120 720 70" stroke="url(#lit)" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M514 300l22 52-22-12-22 12z" fill="#fff"/>
+<rect x="328" y="100" width="178" height="62" rx="14" fill="#2660ff"/>
+<path d="M352 146v-18q0-10 10-10h10m-7-8 8 8-8 8" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="394" y="140" font-family="IBM Plex Mono, Menlo, monospace" font-size="24" font-weight="500" fill="#fff">300 m</text>
+</g>
+<rect x="746" y="84" width="142" height="309" rx="10" fill="#0c1430"/>
+<text x="817" y="150" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="52" font-weight="500" fill="#f4f7fb">62</text>
+<text x="817" y="176" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="14" fill="#8b97b3">km/h</text>
+<line x1="766" y1="204" x2="868" y2="204" stroke="#22305a" stroke-width="2"/>
+<text x="817" y="248" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="25" fill="#cfe0ff">09:41</text>
+<line x1="766" y1="276" x2="868" y2="276" stroke="#22305a" stroke-width="2"/>
+<text x="817" y="318" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="21" fill="#cfe0ff">NE 48°</text>
+<text x="817" y="366" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="17" fill="#8b97b3">12.4 km</text>
+
+<g class="in-car">
+<circle cx="150" cy="650" r="262" fill="none" stroke="#5f8fe8" stroke-width="62"/>
+<circle cx="150" cy="650" r="259" fill="none" stroke="#070a12" stroke-width="56"/>
+<rect x="636" y="456" width="68" height="124" rx="14" fill="#f5f8fc"/>
+<rect x="643" y="466" width="54" height="104" rx="7" fill="url(#map)"/>
+<path d="M670 566c0-30 16-36 16-60v-34" stroke="url(#lit)" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<g class="in-pc">
+<rect x="986" y="398" width="68" height="124" rx="14" fill="#f5f8fc"/>
+<rect x="993" y="408" width="54" height="104" rx="7" fill="url(#map)"/>
+<path d="M1020 508c0-30 16-36 16-60v-34" stroke="url(#lit)" stroke-width="5" fill="none" stroke-linecap="round"/>
 </g>
 </svg><figcaption><span>The phone becomes a small server</span><span>The browser opens its address</span><span>No account, no cloud relay</span></figcaption></figure>
+</section>
+</div></div>
+<div class="wrap">
+<main>
+<section class="block" id="tesla"><h2>In a Tesla<small>Using the car's browser</small></h2><div><dl class="feats"><div><dt>Connecting</dt><dd>Connect the phone to the car's hotspot, or the car to the phone's hotspot. Open the address the app shows in the car's browser. The first one usually works.</dd></div><div><dt>When no address opens<i>Virtual IP</i></dt><dd>The car's browser does not open private addresses such as 10.x or 192.168.x. If your carrier gives the phone only private addresses, turn on “Virtual IP” in the app's settings and open <code class="addr">http://3.3.3.3:8080</code>.</dd></div><div><dt>The picture while driving</dt><dd>The car's browser blocks video while the car moves. BeamCast then sends the screen as still images. They move less smoothly, but the picture stays and the sound goes on.</dd></div><div><dt>Wi-Fi while driving</dt><dd>If the car uses the phone's hotspot, switch on “Remain connected in Drive” for that network in the car's Wi-Fi settings. Without it the connection drops when you set off.</dd></div><div><dt>Navigation beside the phone<i>Android · optional</i></dt><dd>Show the phone screen and a navigation app side by side, with a dashboard for speed and speed cameras in the remaining space.</dd></div></dl><p class="fine">Tesla is a trademark of Tesla, Inc. BeamCast is an independent app and is not affiliated with Tesla, Inc. It works the same way in other cars’ browsers and on a PC.</p></div></section>
 <section class="block" id="how"><h2>How it works<small>Three steps, in order</small></h2><ol class="steps"><li><strong>Join the same network</strong><span>Connect the phone and the receiving device to the phone's hotspot or the same Wi-Fi.</span></li><li><strong>Start mirroring in the app</strong><span>The app shows the address to open.</span></li><li><strong>Type the address in the browser</strong><span>Picture and sound appear right away.</span><br><code class="addr">http://192.168.43.1:8080</code></li></ol></section>
-<section class="block" id="guide"><h2>User guide<small>From connecting to control</small></h2><div><p style="margin:0 0 10px;color:var(--soft)">How to connect, how to arrange the picture, how to set up control from the browser, and what to do when something does not work.</p><ul class="plain"><li><a href="guide-en.html">Read the user guide</a></li></ul></div></section>
-<section class="block" id="features"><h2>What it does</h2><div><dl class="feats"><div><dt>Screen and sound</dt><dd>What the phone shows and plays, as it is. Quality adapts by itself, or you choose it.</dd></div><div><dt>Layouts</dt><dd>Full screen, picture-in-picture, or on the left, right, top or bottom with a dashboard in the remaining space.</dd></div><div><dt>Dashboard and widgets</dt><dd>Clock, speed, heading and altitude, trip distance and time, shown in the browser.</dd></div><div><dt>Speed-camera alerts<i>South Korea</i></dt><dd>About 31,000 fixed cameras, announced by type. Each type can be switched off, and the volume is adjustable.</dd></div><div><dt>Call and message banners<i>Android · optional</i></dt><dd>Only if you grant notification access: incoming calls and messages appear as a banner in the browser.</dd></div><div><dt>Control the phone from the browser<i>Android · optional</i></dt><dd>Touch and type on the phone from the browser, show a display separate from the phone's, and turn the phone's screen off while mirroring.</dd></div></dl><p class="fine">Control from the browser needs one switch in Android’s Accessibility settings. Extras such as turning the phone screen fully off or a separate display need the “privileged daemon”. The user guide explains both.</p></div></section>
 <section class="block" id="safety"><h2>While driving</h2><div><p class="warn">Drivers must not watch or operate the screen while driving. In a car, BeamCast is for passengers, or for use while parked.</p><p>Many car browsers do not play video while the car is moving. BeamCast then sends the picture as still images, which move less smoothly. Follow the law where you drive.</p></div></section>
+<section class="block" id="features"><h2>What it does</h2><div><dl class="feats"><div><dt>Screen and sound</dt><dd>What the phone shows and plays, as it is. Quality adapts by itself, or you choose it.</dd></div><div><dt>Layouts</dt><dd>Full screen, picture-in-picture, or on the left, right, top or bottom with a dashboard in the remaining space.</dd></div><div><dt>Dashboard and widgets</dt><dd>Clock, speed, heading and altitude, trip distance and time, shown in the browser.</dd></div><div><dt>Speed-camera alerts<i>South Korea</i></dt><dd>About 31,000 fixed cameras, announced by type. Each type can be switched off, and the volume is adjustable.</dd></div><div><dt>Call and message banners<i>Android · optional</i></dt><dd>Only if you grant notification access: incoming calls and messages appear as a banner in the browser.</dd></div><div><dt>Control the phone from the browser<i>Android · optional</i></dt><dd>Touch and type on the phone from the browser, show a display separate from the phone's, and turn the phone's screen off while mirroring.</dd></div></dl><p class="fine">Control from the browser needs one switch in Android’s Accessibility settings. Extras such as turning the phone screen fully off or a separate display need the “privileged daemon”. The user guide explains both.</p></div></section>
+<section class="block" id="guide"><h2>User guide<small>From connecting to control</small></h2><div><p style="margin:0 0 10px;color:var(--soft)">How to connect, how to arrange the picture, how to set up control from the browser, and what to do when something does not work.</p><ul class="plain"><li><a href="guide-en.html">Read the user guide</a></li></ul></div></section>
 <section class="block" id="requirements"><h2>What you need</h2><ul class="plain"><li><b>Phone</b>An Android phone or an iPhone</li><li><b>Receiving device</b>Anything with a web browser — a car's touchscreen, a PC</li><li><b>Network</b>Both on the same network (the phone's hotspot or Wi-Fi)</li><li><b>Languages</b>13 languages, including English, Korean and Japanese</li></ul></section>
 <section class="block" id="know"><h2>Good to know</h2><dl class="feats"><div><dt>Other people on the network</dt><dd>Anyone on the same network who opens the address can see the screen and, if control is switched on, operate the phone. Use your own hotspot or a network you trust.</dd></div><div><dt>Battery and heat</dt><dd>The phone encodes and sends its screen continuously: it uses more battery and gets warm. Charge it on long sessions and keep it out of direct sun. When it gets hot, the app lowers the quality by itself.</dd></div><div><dt>Quality while driving</dt><dd>Many car browsers block video while the car moves. BeamCast then sends still images, which move less smoothly.</dd></div><div><dt>Sound</dt><dd>Browsers play sound only after a tap: press the sound button on the page once. Phone-call audio is not sent.</dd></div><div><dt>Speed-camera alerts</dt><dd>Fixed cameras from South Korea’s public data only; mobile enforcement and recently changed cameras may be missing. They are a hint: follow the actual signs and limits.</dd></div><div><dt>The phone’s screen</dt><dd>The phone’s screen has to stay on while mirroring. On Android the Screen off button dims it (or switches it fully off with the daemon).</dd></div></dl></section>
 <section class="block" id="faq"><h2>Questions</h2><div><details><summary>Do I need an account?</summary><p>No. There is no account. Settings are stored only on the phone.</p></details><details><summary>Does it use cellular data?</summary><p>Mirroring itself does not. Picture and sound travel only inside the local network between the phone and the browser (hotspot or Wi-Fi) and never go out to the internet. Apps running on the phone (navigation, music or video streaming) use data as they always do, and the app’s ads and speed-camera list updates use the internet too. If the car is connected to the phone’s hotspot, the car’s own internet use may go through the phone’s data.</p></details><details><summary>Do I have to install anything on the receiving side?</summary><p>No. A web browser is enough. Open the address the app shows.</p></details><details><summary>Why are apps like Netflix black?</summary><p>Some video and banking apps block screen recording and mirroring themselves. Their screens appear black, and BeamCast cannot change that.</p></details><details><summary>Do iPhone and Android differ?</summary><p>Screen and sound mirroring, layouts, the dashboard and widgets work on both. Controlling the phone from the browser, call and message banners, turning the phone screen off and a navigation app beside the picture are Android only. iOS does not let an app control other apps or put them on a separate display.</p></details><details><summary>Does my screen pass through a server on the internet?</summary><p>No. Picture and sound go straight from the phone to the browser you opened, over the local network. Nothing is sent to or stored on the developer’s servers.</p></details><details><summary>Can other people see my screen?</summary><p>Anyone on the same network who opens the address can. Use your own hotspot or a network you trust.</p></details><details><summary>The picture is less smooth while driving.</summary><p>When the car browser refuses video while moving, BeamCast switches to still images.</p></details><details><summary>Are there ads?</summary><p>The phone app may show one full-screen ad after you stop mirroring, at most once a day and not during your first three uses. There are no ads in the browser.</p></details></div></section>
@@ -71,6 +100,6 @@
 <section class="block" id="privacy"><h2>Privacy</h2><div><p style="margin:0 0 10px;color:var(--soft)">BeamCast has no accounts, and the developer collects no personal information.</p><ul class="plain"><li><a href="privacy-en.html">Privacy Policy (English)</a></li><li><a href="privacy.html">개인정보처리방침 (한국어)</a></li></ul></div></section>
 </main>
 <footer><span>© 2026 CodeOnMe</span><span><a href="en.html">BeamCast</a> · <a href="guide-en.html">User guide</a> · <a href="privacy-en.html">Privacy</a> · <a href="mailto:no1steel@codeonme.co.kr">no1steel@codeonme.co.kr</a></span></footer>
-</div>
+</div><script>document.querySelectorAll('.where button').forEach(function(b){b.addEventListener('click',function(){document.querySelector('.hero').dataset.where=b.value;document.querySelectorAll('.where button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})})})</script>
 </body>
 </html>
