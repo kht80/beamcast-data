@@ -22,6 +22,7 @@
 <figure class="scene"><svg viewBox="0 0 1200 600" role="img" aria-label="A car's cabin at night from the driver's seat. Light from a phone on the console reaches the wide centre screen, which shows navigation">
 <defs>
 <linearGradient id="lit" x1="0" x2="1"><stop offset="0" stop-color="#2660ff"/><stop offset="1" stop-color="#7de3ff"/></linearGradient>
+<linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27407f"/><stop offset="1" stop-color="#162448"/></linearGradient>
 <linearGradient id="map" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16306e"/><stop offset="1" stop-color="#0d1c44"/></linearGradient>
 <linearGradient id="fan" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8fdcff" stop-opacity=".85"/><stop offset="1" stop-color="#8fdcff" stop-opacity=".16"/></linearGradient>
 <linearGradient id="fan-side" x1="1" x2="0"><stop offset="0" stop-color="#8fdcff" stop-opacity=".85"/><stop offset="1" stop-color="#8fdcff" stop-opacity=".16"/></linearGradient>
@@ -51,6 +52,7 @@
 <circle cx="330" cy="60" r="4.5" fill="#33426b"/><circle cx="346" cy="60" r="4.5" fill="#33426b"/>
 <text class="in-car" x="368" y="66" font-family="IBM Plex Mono, Menlo, monospace" font-size="16" fill="#cfe0ff">http://3.3.3.3:8080<tspan class="caret" fill="#8fd8ff">▏</tspan></text>
 <text class="in-pc" x="368" y="66" font-family="IBM Plex Mono, Menlo, monospace" font-size="16" fill="#cfe0ff">http://192.168.0.12:8080<tspan class="caret" fill="#8fd8ff">▏</tspan></text>
+<g class="in-car">
 <g clip-path="url(#pic)">
 <rect x="312" y="84" width="424" height="309" fill="url(#map)"/>
 <path d="M300 300L760 236M420 70L470 410M600 70L560 410M300 170L760 140" stroke="#24407f" stroke-width="10" fill="none"/>
@@ -70,6 +72,24 @@
 <line x1="766" y1="276" x2="868" y2="276" stroke="#22305a" stroke-width="2"/>
 <text x="817" y="318" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="21" fill="#cfe0ff">NE 48°</text>
 <text x="817" y="366" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace" font-size="17" fill="#8b97b3">12.4 km</text>
+</g>
+<g class="in-pc">
+<rect x="312" y="84" width="576" height="309" rx="10" fill="#070b18"/>
+<rect x="524" y="90" width="152" height="297" rx="12" fill="url(#scr)"/>
+<rect x="538" y="104" width="64" height="9" rx="4.5" fill="#8fd8ff"/>
+<rect x="538" y="122" width="112" height="6" rx="3" fill="#6f86bd"/>
+<rect x="538" y="134" width="88" height="6" rx="3" fill="#6f86bd" opacity=".7"/>
+<rect x="538" y="154" width="124" height="84" rx="9" fill="#0e1730" opacity=".8"/>
+<circle cx="560" cy="196" r="13" fill="#2660ff"/>
+<rect x="582" y="186" width="64" height="8" rx="4" fill="#cfe0ff"/>
+<rect x="582" y="201" width="44" height="6" rx="3" fill="#6f86bd"/>
+<rect x="538" y="250" width="124" height="46" rx="9" fill="#0e1730" opacity=".8"/>
+<rect x="550" y="262" width="76" height="7" rx="3.5" fill="#cfe0ff"/>
+<rect x="550" y="277" width="52" height="6" rx="3" fill="#6f86bd"/>
+<rect x="538" y="312" width="58" height="24" rx="12" fill="#2660ff"/>
+<rect x="604" y="312" width="58" height="24" rx="12" fill="#22305a"/>
+<rect x="576" y="368" width="48" height="5" rx="2.5" fill="#6f86bd"/>
+</g>
 
 <g class="in-car">
 <circle cx="150" cy="650" r="262" fill="none" stroke="#5f8fe8" stroke-width="62"/>
@@ -80,8 +100,15 @@
 </g>
 <g class="in-pc">
 <rect x="986" y="398" width="68" height="124" rx="14" fill="#f5f8fc"/>
-<rect x="993" y="408" width="54" height="104" rx="7" fill="url(#map)"/>
-<path d="M1020 508c0-30 16-36 16-60v-34" stroke="url(#lit)" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="993" y="408" width="54" height="104" rx="7" fill="url(#scr)"/>
+<rect x="999" y="415" width="22" height="4" rx="2" fill="#8fd8ff"/>
+<rect x="999" y="423" width="38" height="3" rx="1.5" fill="#6f86bd"/>
+<rect x="999" y="432" width="42" height="28" rx="4" fill="#0e1730" opacity=".8"/>
+<circle cx="1007" cy="446" r="4.5" fill="#2660ff"/>
+<rect x="1015" y="443" width="20" height="3" rx="1.5" fill="#cfe0ff"/>
+<rect x="999" y="465" width="42" height="16" rx="4" fill="#0e1730" opacity=".8"/>
+<rect x="999" y="487" width="19" height="8" rx="4" fill="#2660ff"/>
+<rect x="1022" y="487" width="19" height="8" rx="4" fill="#22305a"/>
 </g>
 </svg><figcaption><span>The phone becomes a small server</span><span>The browser opens its address</span><span>No account, no cloud relay</span></figcaption></figure>
 </section>
